@@ -1,0 +1,11 @@
+.tis{
+    background-color: aquamarine;
+}
+*{
+    /* border: 33px solid black; */
+}
+div{
+    border: 11px solid rgb(68, 7, 64);
+    border-radius: 32px;
+    padding: 33px;
+}
